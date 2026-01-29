@@ -1,0 +1,100 @@
+{
+  "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-opencode/master/assets/oh-my-opencode.schema.json",
+  "google_auth": false,
+  "agents": {
+    "sisyphus": {
+      "model": "llm-proxy/firmware/claude-opus-4-5",
+      "temperature": 0.2
+    },
+    "prometheus": {
+      "model": "llm-proxy/firmware/claude-opus-4-5",
+      "temperature": 0.2
+    },
+    "oracle": {
+      "model": "openai/gpt-5.2",
+      "temperature": 0.1,
+      "variant": "high"
+    },
+    "build": {
+      "model": "llm-proxy/firmware/gpt-5.2",
+      "temperature": 0.2
+    },
+    "plan": {
+      "model": "llm-proxy/firmware/claude-opus-4-5",
+      "temperature": 0.2
+    },
+    "code-reviewer": {
+      "model": "llm-proxy/firmware/claude-sonnet-4-5-20250929",
+      "temperature": 0.1
+    },
+    "general": {
+      "model": "llm-proxy/firmware/claude-haiku-4-5-20251001",
+      "temperature": 0.3
+    },
+    "librarian": {
+      "model": "llm-proxy/firmware/claude-sonnet-4-5-20250929",
+      "temperature": 0.3
+    },
+    "explore": {
+      "model": "llm-proxy/firmware/claude-haiku-4-5-20251001",
+      "temperature": 0.3
+    },
+    "frontend-ui-ux-engineer": {
+      "model": "llm-proxy/firmware/gemini-3-pro-preview",
+      "temperature": 0.4
+    },
+    "document-writer": {
+      "model": "llm-proxy/firmware/claude-haiku-4-5-20251001",
+      "temperature": 0.3
+    },
+    "multimodal-looker": {
+      "model": "llm-proxy/firmware/gemini-3-flash-preview",
+      "temperature": 0.3
+    },
+    "thorough-reviewer": {
+      "model": "openai/gpt-5.2-codex:xhigh",
+      "temperature": 0.1
+    },
+    "metis": {
+      "model": "llm-proxy/firmware/claude-opus-4-5",
+      "temperature": 0.2
+    },
+    "momus": {
+      "model": "openai/gpt-5.2",
+      "variant": "medium"
+    },
+    "atlas": {
+      "model": "llm-proxy/firmware/claude-sonnet-4-5-20250929",
+      "temperature": 0.2
+    }
+  },
+  "model_options": {
+    "llm-proxy/firmware/gpt-5.2": {
+      "reasoning_effort": "high"
+    }
+  },
+  "categories": {
+    "visual-engineering": {
+      "model": "llm-proxy/firmware/gemini-3-pro-preview"
+    },
+    "ultrabrain": {
+      "model": "openai/gpt-5.2-codex",
+      "variant": "xhigh"
+    },
+    "artistry": {
+      "model": "llm-proxy/firmware/gemini-3-pro-preview"
+    },
+    "quick": {
+      "model": "llm-proxy/firmware/claude-haiku-4-5-20251001"
+    },
+    "unspecified-low": {
+      "model": "llm-proxy/firmware/claude-sonnet-4-5-20250929"
+    },
+    "unspecified-high": {
+      "model": "llm-proxy/firmware/claude-opus-4-5"
+    },
+    "writing": {
+      "model": "llm-proxy/firmware/gemini-3-flash-preview"
+    }
+  }
+}

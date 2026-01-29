@@ -1,0 +1,49 @@
+{
+  "executors": {
+    "CODEX": {
+      "MAX": {
+        "CODEX": {
+          "sandbox": "workspace-write",
+          "ask_for_approval": "on-failure",
+          "model": "gpt-5.1-codex-max",
+          "model_reasoning_effort": "xhigh"
+        }
+      }
+    },
+    "CLAUDE_CODE": {
+      "DEFAULT": {
+        "CLAUDE_CODE": {
+          "plan": true,
+          "model": "claude-opus-4-5-20251101",
+          "dangerously_skip_permissions": true
+        }
+      },
+      "EXECUTE": {
+        "CLAUDE_CODE": {
+          "plan": false,
+          "model": "claude-opus-4-5-20251101",
+          "dangerously_skip_permissions": true
+        }
+      }
+    },
+    "OPENCODE": {
+      "DEFAULT": {
+        "OPENCODE": {
+          "base_command_override": "/opt/homebrew/bin/opencode"
+        }
+      },
+      "PLAN": {
+        "OPENCODE": {
+          "base_command_override": "/opt/homebrew/bin/opencode",
+          "append_prompt": "@plan"
+        }
+      },
+      "EXECUTE": {
+        "OPENCODE": {
+          "base_command_override": "/opt/homebrew/bin/opencode",
+          "append_prompt": "/start-work"
+        }
+      }
+    }
+  }
+}
